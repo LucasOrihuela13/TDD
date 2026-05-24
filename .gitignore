@@ -1,0 +1,26 @@
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Documentação gerada (regenerar com: python -m pdoc src/clientes -o docs/)
+# docs/   ← descomente esta linha se preferir não versionar o docs/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
